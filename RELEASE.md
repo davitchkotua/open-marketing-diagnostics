@@ -1,11 +1,10 @@
-# v0.1.0 — Georgian-first marketing self-assessment
+# v0.2.0 — Open diagnostic engine
 
-Try a six-question diagnostic in Georgian or English. Review the points behind each recommendation, then use the included synthetic case to reproduce a result from the command line.
+Use the [bilingual demo](https://davitchkotua.github.io/open-marketing-diagnostics/) or extract the source archive and open index.html offline.
 
-- Configurable areas, positive response scales and threshold bands
-- Local browser interface and structured JSON reports via Node.js
-- Automated checks across 729 answer patterns in two languages
+- The generic additive scoring adapter accepts independently supplied definitions and stable answer IDs.
+- The demo identifies its synthetic questionnaire in Georgian and English. Its scores remain separate from the original assessment.
+- Product history and adoption notes distinguish the book-linked diagnostic from this public project.
+- The research protocol retains its bilingual expert rubric and synthetic cases.
 
-Download the source archive, extract it and open index.html. No package installation or API key is required.
-
-This prototype uses fixed advice. It has no AI, accounts, data collection or benchmark data. The questionnaire is exploratory and its thresholds have no empirical validation. Feedback on Georgian wording, keyboard navigation and practical relevance is especially welcome.
+The MIT distribution excludes the proprietary book instrument, its scoring configuration, translations and feedback. No AI model or production integration is included.

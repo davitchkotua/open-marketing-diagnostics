@@ -17,3 +17,9 @@ Each area's percentage equals 100 × sum / (item count × highest index). Averag
 ## Future extension boundary
 
 Keep model providers outside assess. A future adapter could accept {report, consentedContext, locale} and return {suggestions, evidence, uncertainty, modelVersion, promptVersion}. Validate output separately, preserve the base report on failure and require a human decision. Store expert judgments against pseudonymous case IDs separately from prompts. No adapter, storage or model evaluation is implemented.
+
+## Additive adapter
+
+The public browser example continues to use engine.js and the synthetic questionnaire. For a separate additive scale, call adapter.js with your own trusted definition. See [the synthetic test](adapter.test.js) for a minimal example. Provide axes keyed by ID, ordered items with an axis and unique choice IDs, finite points, ascending inclusive upper bounds and localized reports keyed by category. Pass one choice ID per item in item order. The result contains a raw total, dimension totals, category and localized feedback. No normalization occurs.
+
+Keep private definitions outside this repository, its history, test fixtures, CI logs and release archives. Anything loaded by a public browser is readable by visitors.

@@ -1,10 +1,20 @@
 # Open Marketing Diagnostics
 
-**ქართული** · გახსენით `index.html`, გაიხსენეთ ბოლო 90 დღე და უპასუხეთ ექვს კითხვას. ნახავთ, რომელი მიმართულებით ღირს მუშაობის დაწყება და რა შეგიძლიათ სცადოთ. ანგარიშის შექმნა საჭირო არ არის.
+[Live demo](https://davitchkotua.github.io/open-marketing-diagnostics/) · [Product history](PRODUCT-HISTORY.md) · [Adoption](ADOPTION.md) · [Research](RESEARCH.md)
+
+**ქართული** · ეს არის ღია ძრავის სასწავლო მაგალითი. წიგნის ორიგინალური ქვიზი ცალკე ინსტრუმენტია. · გახსენით `index.html`, გაიხსენეთ ბოლო 90 დღე და უპასუხეთ ექვს კითხვას. ნახავთ, რომელი მიმართულებით ღირს მუშაობის დაწყება და რა შეგიძლიათ სცადოთ. ანგარიშის შექმნა საჭირო არ არის.
 
 A Georgian-first, offline tool for small businesses, teachers and researchers. Georgian is the default language throughout the questionnaire and report. Switch to English to discuss the same answers with an adviser. Scores come from shared rules, so switching languages needs no translation service, API credits or model.
 
-## What works today
+## Provenance and version boundaries
+
+[Davit Chkotua](https://marketingarchitect.net/#about) is a Marketing Architect, author and Associate Professor at BTU. He developed the original business diagnostic using his Marketing Architecture methodology at [Marketing Architect Studio](https://marketingarchitect.net/). A QR code in his [marketing book](https://marketingarchitect.net/#service-book) takes readers through the [book entry point](https://marketingarchitect.net/book/quiz) to the [original Georgian assessment](https://marketingarchitect.net/quiz). Businesses use it for an initial review of their marketing systems.
+
+Open Marketing Diagnostics is the independent public software project derived from that workflow. Its purpose is to let developers and researchers build transparent assessments in Georgian and other low-resource languages using their own instruments. **The public demo uses six synthetic questions.** Its scores cannot be compared with book results. Version 0.2.0 includes a [generic scoring adapter](ARCHITECTURE.md#additive-adapter) for independently supplied definitions. The book questionnaire, translations, scoring configuration and narrative feedback are excluded from the MIT distribution. No proprietary content is needed for the public example or tests.
+
+The longer-term goal is AI-assisted deeper diagnostics and marketing decision support. The [research protocol](RESEARCH.md) distinguishes deterministic scoring from expert judgments. No model evaluation has been conducted. Original product usage is separate from repository adoption.
+
+## What works today in the public v0.2.0 example
 
 Six questions cover customer insight, offer testing and repeat business. The report shows raw points, a score out of 100, the weakest areas and a fixed action for each area. Answers stay in the browser. No email, sign-in or analytics.
 

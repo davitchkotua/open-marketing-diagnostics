@@ -12,6 +12,8 @@ function render() {
   const t = (en,ka) => [en,ka][i]
   const previous = [...main.querySelectorAll('input:checked')].map(n => n.id)
   main.replaceChildren()
+  add(main,'strong',t('Synthetic demo · Separate from the book assessment',
+    'სასწავლო დემო · წიგნის ქვიზი ცალკე ინსტრუმენტია'))
   add(main,'p',t('Think about the last 90 days. Answers stay on this page.',
     'გაიხსენეთ ბოლო 90 დღე. პასუხები მხოლოდ ამ გვერდზე რჩება.'))
   const form = add(main,'form')
