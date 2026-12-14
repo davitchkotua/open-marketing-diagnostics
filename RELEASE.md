@@ -1,4 +1,4 @@
-# v0.1.0 — Georgian-first marketing self-assessment (draft)
+# v0.1.0 — Georgian-first marketing self-assessment
 
 Try a six-question diagnostic in Georgian or English. Review the points behind each recommendation, then use the included synthetic case to reproduce a result from the command line.
 

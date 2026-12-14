@@ -47,8 +47,8 @@ In low-resource language settings, a small, inspectable bilingual instrument let
 
 ## Static demo
 
-The [Pages guide](PAGES.md) explains hosting and privacy. Local use works without deployment.
+[Open the live demo](https://davitchkotua.github.io/open-marketing-diagnostics/). The [Pages guide](PAGES.md) explains hosting and privacy. Local use works without deployment.
 
 [Roadmap](ROADMAP.md) · [Security](SECURITY.md) · [Release notes](RELEASE.md)
 
-Founder: Davit Chkotua · Proposed [MIT license](LICENSE), pending rights confirmation before public release.
+Founder: Davit Chkotua · Licensed under the [MIT License](LICENSE).
