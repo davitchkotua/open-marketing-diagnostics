@@ -1,8 +1,18 @@
 # Open Marketing Diagnostics
 
-A local, bilingual marketing self-assessment for small businesses and classrooms. A Georgian-speaking owner and an English-speaking adviser can review the same six answers, see which practices need attention and discuss a concrete next step.
+**ქართული** · გახსენით `index.html`, გაიხსენეთ ბოლო 90 დღე და უპასუხეთ ექვს კითხვას. ნახავთ, რომელი მიმართულებით ღირს მუშაობის დაწყება და რა შეგიძლიათ სცადოთ. ანგარიშის შექმნა საჭირო არ არის.
 
-**Prototype · Georgian and English · No account, analytics, network service or AI required**
+A Georgian-first, offline tool for small businesses, teachers and researchers. Georgian is the default language throughout the questionnaire and report. Switch to English to discuss the same answers with an adviser. Scores come from shared rules, so switching languages needs no translation service, API credits or model.
+
+## What works today
+
+Six questions cover customer insight, offer testing and repeat business. The report shows raw points, a score out of 100, the weakest areas and a fixed action for each area. Answers stay in the browser. No email, sign-in or analytics.
+
+**Planned research** includes optional AI suggestions, expert review and multilingual reliability studies. No AI runs in this version. The instrument has not been validated for business outcomes.
+
+## How scoring works
+
+Choose Never (0), Sometimes (1) or Consistently (2). Each area earns a percentage of its possible points. Average the three percentages with equal weight and round once. Scores of 0–39 suggest starting a routine, 40–79 improving consistency and 80–100 reviewing and refining. Stars mark all areas tied for the lowest percentage, except at a perfect score. These cutoffs are design choices.
 
 ## Installation and first assessment
 
@@ -27,10 +37,18 @@ console.log(report.score, report.priorities) // 83, ['listening', 'testing']
 
 These prompts support reflection. Scores have no established predictive validity or population benchmarks. Repeat purchases may be irrelevant to one-off services. Adapt the instrument before use.
 
-## Project scope
+## Research and contributions
 
-This independent implementation grew from a book-linked diagnostic workflow. It uses original prompts and feedback. It does not collect leads or connect to commercial systems. The goal is to make transparent diagnostics accessible in Georgian and provide a reproducible starting point for decision-support research in low-resource languages.
+In low-resource language settings, a small, inspectable bilingual instrument lets a class compare wording and decisions without buying access to a model. The tests check every default response pattern in both languages. Numerical parity alone cannot establish translation quality. The [proposed study](RESEARCH.md) describes how to test those questions separately.
 
-See [architecture and configuration](ARCHITECTURE.md), [research protocol](RESEARCH.md), [roadmap](ROADMAP.md), [contributing](CONTRIBUTING.md) and [security](SECURITY.md).
+- **Georgian speakers** can flag ambiguous wording with a proposed alternative and its intended meaning.
+- **Educators and business owners** can contribute synthetic examples where a suggested action is impractical.
+- **Developers** can adapt the [instrument](ARCHITECTURE.md), extend language support or improve keyboard access. Start with [open issues](https://github.com/davitchkotua/open-marketing-diagnostics/issues) and the [contribution guide](CONTRIBUTING.md).
 
-Founder: Davit Chkotua · Proposed license: [MIT](LICENSE), pending rights confirmation before public release.
+## Static demo
+
+The [Pages guide](PAGES.md) explains hosting and privacy. Local use works without deployment.
+
+[Roadmap](ROADMAP.md) · [Security](SECURITY.md) · [Release notes](RELEASE.md)
+
+Founder: Davit Chkotua · Proposed [MIT license](LICENSE), pending rights confirmation before public release.
